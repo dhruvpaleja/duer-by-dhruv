@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The world's most comfortable pants · DUER landing concept (by Dhruv Paleja)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#1c2646;--ink:#111921;--cr:#fcfaf7;--sand:#efe9df;--g:#6b7079;--line:#e3ddd3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Barlow,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cr)}
+.cond{font-family:"Barlow Condensed",Barlow,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.bar{background:var(--nv);color:var(--cr);text-align:center;padding:10px;font-size:13px;font-weight:600}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 40px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{font-family:"Barlow Condensed";font-weight:800;font-size:30px;letter-spacing:.14em;color:var(--ink)}
+header nav{display:flex;gap:30px;font-size:15px;font-weight:500}
+.btn{display:inline-block;padding:15px 26px;font-weight:700;font-size:14px;text-decoration:none;border:1.5px solid transparent}
+.nv{background:var(--nv);color:#fff}.wh{background:#fff;color:var(--nv)}.ln{border-color:#fff;color:#fff}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,25,33,.86) 0,rgba(17,25,33,.55) 42%,rgba(17,25,33,0) 70%);z-index:1}
+.hero .l{position:relative;z-index:2;padding:60px 56px;max-width:700px}
+.kick{font-size:15px;color:#e9dcc9}
+h1{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:clamp(56px,7vw,104px);line-height:.9;letter-spacing:-.005em;margin:14px 0 18px}
+.sub{font-size:20px;line-height:1.5;color:#e8e8e8;max-width:520px;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:28px;margin-top:34px;font-size:14px;color:#d9d9d9;flex-wrap:wrap}
+.proof b{display:block;color:#fff;font-size:17px}
+.quote{background:var(--nv);color:var(--cr);padding:34px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.quote p{margin:0;font-size:22px;line-height:1.45;font-style:italic;font-weight:600}
+.quote small{display:block;margin-top:10px;font-style:normal;font-size:13px;opacity:.75}
+.quote .side{border-left:1px solid rgba(255,255,255,.25);padding-left:30px;font-size:17px;line-height:1.5}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+h2{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:56px;line-height:.95;margin:10px 0 12px}
+.lab{color:var(--nv);font-size:14px;font-weight:700}
+.find{margin-top:80px}
+.find>p{font-size:19px;color:#3d434b;margin:0 0 22px}
+.tog{display:inline-flex;border:1.5px solid var(--nv);margin-bottom:16px}
+.tog button,.opts button{font:inherit;cursor:pointer}
+.tog button{border:0;background:#fff;color:var(--nv);font-weight:700;padding:10px 22px;font-size:15px}
+.tog button.on{background:var(--nv);color:#fff}
+.opts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.opts button{font-weight:600;font-size:16px;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:13px 18px}
+.opts button.on{border-color:var(--nv);box-shadow:inset 0 0 0 1.5px var(--nv);color:var(--nv)}
+.res{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--line)}
+.res .img{background:var(--sand);display:grid;grid-template-columns:1fr 1fr;gap:2px;min-height:520px}
+.res .img img{width:100%;height:100%;object-fit:cover;display:block}
+.res .txt{padding:44px}
+.res small{color:var(--nv);font-size:14px;font-weight:700}
+.res h3{font-family:"Barlow Condensed";text-transform:uppercase;font-size:40px;line-height:1;margin:12px 0 6px}
+.res .fab{font-size:15px;color:var(--g);margin-bottom:14px}
+.price{font-size:24px;font-weight:700;margin-bottom:18px}.price s{color:var(--g);font-weight:500;font-size:18px;margin-left:8px}
+.res p{font-size:17px;line-height:1.6;color:#3d434b;margin:0 0 18px}
+.spec{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px}
+.spec span{background:var(--sand);padding:7px 12px;font-size:13.5px;font-weight:600}
+.fabs{margin-top:90px}
+.sw{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.sw div{background:#fff;border:1px solid var(--line)}
+.sw img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.sw b{display:block;padding:14px 14px 2px;font-size:17px}
+.sw span{display:block;padding:0 14px 16px;font-size:14px;color:var(--g);line-height:1.45}
+.ugc{margin-top:90px}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ph{aspect-ratio:9/16;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;background:#222}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(17,25,33,.92) 100%)}
+.ph .cap{position:absolute;top:16%;left:14px;right:14px;z-index:2;background:#fff;color:var(--ink);padding:8px 10px;font-weight:800;font-size:16px;text-align:center;animation:pop 3s infinite}
+@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.ph i,.ph b,.ph p{position:relative;z-index:2}
+.ph i{font-style:normal;font-size:12px;opacity:.85}
+.ph b{font-size:20px;line-height:1.15;margin:6px 0}
+.ph p{margin:0;font-size:14px;line-height:1.4;opacity:.92}
+.offer{margin-top:22px;font-size:18px;color:#3d434b}
+.foot{max-width:1220px;margin:70px auto 40px;padding:0 24px;font-size:12.5px;color:var(--g);line-height:1.5}
+@media(max-width:900px){.res,.quote{grid-template-columns:1fr}.sw{grid-template-columns:1fr 1fr}.phones{grid-template-columns:1fr 1fr}header nav{display:none}.hero .l{padding:40px 24px}.quote .side{border:0;padding:0}}
+</style>
+</head>
+<body>
+<div class="bar">Free shipping over $99 · Order by Dec 15 for guaranteed Dec 24 delivery</div>
+<header><span class="logo">DUER</span><nav><span>Men</span><span>Women</span><span>Our Fabrics</span><span>Gift Guide</span></nav><a class="btn nv cond" href="#find">Find my pair</a></header>
+
+<section class="hero">
+<img src="https://duer.com/cdn/shop/files/Homepage_Hero-Desktop-Option_1_1eae339a-10b1-4b9f-b6e7-99cec3edbaab.jpg?width=2000" alt="Two people in DUER pants at a holiday dinner">
+<div class="l">
+<span class="kick cond">Canadian owned, built for the world</span>
+<h1>The world's most comfortable pants.</h1>
+<p class="sub">They look like denim or a sharp trouser and feel like your favourite sweats. Pick your day and we'll match the fabric made for it.</p>
+<div class="ctas"><a class="btn wh cond" href="#find">Find my pair</a><a class="btn ln cond" href="#fabrics">See the fabrics</a></div>
+<div class="proof"><span><b>Built-in stretch</b>in every fabric</span><span><b>96% plant-based</b>No Sweat fabric</span><span><b>Free shipping</b>over $99</span></div>
+</div>
+</section>
+
+<section class="quote">
+<p>"DUER is known for their impeccable fits, style and comfort; multiple members of the Forbes Vetted team vouch for the brand's high quality."<small>Forbes Vetted, as quoted in DUER's own ads</small></p>
+<div class="side">On soccer's biggest stage, national team coach <b>Jesse Marsch</b> wears No Sweat.</div>
+</section>
+
+<section class="find wrap" id="find">
+<span class="lab cond">Pant finder</span>
+<h2>What's your day?</h2>
+<p>Tap one. Same comfort, different fabric for each kind of day.</p>
+<div class="tog" id="tog"><button class="on" data-g="m">Men</button><button data-g="w">Women</button></div>
+<div class="opts" id="opts">
+<button class="on" data-k="desk">Desk to dinner</button>
+<button data-k="move">On the move all day</button>
+<button data-k="heat">Hot days</button>
+<button data-k="cold">Cold, wet days</button>
+<button data-k="office">The office, sharp</button>
+</div>
+<div class="res">
+<div class="img"><img id="i1" src="" alt=""><img id="i2" src="" alt=""></div>
+<div class="txt">
+<small class="cond" id="rk"></small>
+<h3 id="rt"></h3>
+<div class="fab" id="rf"></div>
+<div class="price" id="rp"></div>
+<p id="rd"></p>
+<div class="spec" id="rs"></div>
+<a class="btn nv cond" id="ra" href="#">Shop this pair</a>
+</div>
+</div>
+</section>
+
+<section class="fabs wrap" id="fabrics">
+<span class="lab cond">Why they feel like that</span>
+<h2>Five fabrics. One promise.</h2>
+<div class="sw">
+<div><img src="https://duer.com/cdn/shop/files/ns-swatch.jpg?width=400" alt="No Sweat swatch"><b>No Sweat</b><span>9.88 oz · cotton + TENCEL™ Lyocell · sweatpant soft</span></div>
+<div><img src="https://duer.com/cdn/shop/files/pd-swatch.jpg?width=400" alt="Performance Denim swatch"><b>Performance Denim</b><span>10.2 oz · COOLMAX® fibres · antimicrobial finish</span></div>
+<div><img src="https://duer.com/cdn/shop/files/pd-lite.jpg?width=400" alt="Performance Denim Lite swatch"><b>Performance Denim Lite</b><span>7.5 oz · 25% lighter · for the heat</span></div>
+<div><img src="https://duer.com/cdn/shop/files/techfleece-main.jpg?width=400" alt="Tech Fleece Denim"><b>Tech Fleece</b><span>12.5 oz · fleece interwoven · DWR finish</span></div>
+<div><img src="https://duer.com/cdn/shop/files/nustretch-swatch.jpg?width=400" alt="NuStretch swatch"><b>NuStretch</b><span>210 gsm · four-way stretch · holds its shape</span></div>
+</div>
+</section>
+
+<section class="ugc wrap">
+<span class="lab cond">UGC to run to it</span>
+<h2>The ads I'd send here</h2>
+<div class="phones">
+<div class="ph"><img src="https://cdn.shopify.com/s/files/1/1662/1831/files/MFNS1001-No_Sweat_Slim-KELP_5243.jpg" alt=""><span class="cap">desk → patio, same pants</span><i class="cond">Creator · 9:16 · 15s</i><b>One pair, whole day</b><p>9am standup, 7pm dinner. Never changed.</p></div>
+<div class="ph"><img src="https://cdn.shopify.com/s/files/1/1662/1831/files/MBT10019-Performance_Denim_Slim_Straight-Rinse_1166.jpg" alt=""><span class="cap">the squat test, in jeans</span><i class="cond">Demo · 4:5 · 12s</i><b>Jeans that move</b><p>Deep squat, bike mount, stairs two at a time.</p></div>
+<div class="ph"><img src="https://cdn.shopify.com/s/files/1/1662/1831/files/MBT10015-Tech_Fleece_Denim_Straight-ColdFront_3659.jpg" alt=""><span class="cap">January bus stop</span><i class="cond">Street · 9:16 · 15s</i><b>Warm denim, no long johns</b><p>Snow, wind, a coffee. Fleece inside, denim outside.</p></div>
+<div class="ph"><img src="https://cdn.shopify.com/s/files/1/1662/1831/files/WFIS5034-LDF-No_Sweat_Denim_High_Rise_Slim_Straight-London_Fog_5743.jpg" alt=""><span class="cap">"wait, these are jeans?"</span><i class="cond">Reaction · 9:16 · 10s</i><b>The touch test</b><p>Friend feels the fabric, can't believe it.</p></div>
+</div>
+<p class="offer">We can turn around 10 UGC ads a week like these, cut for 9:16 and 4:5, all pointing at the finder above.</p>
+</section>
+
+<p class="foot">Unsolicited landing-page concept by Dhruv Paleja, not affiliated with DUER. Photos, product names, prices (CAD, 5 Dec 2026), fabric specs and the Forbes Vetted and Jesse Marsch lines are DUER's own, from duer.com/en-ca and DUER's Meta ads. The four ad cards are concept scripts, not real customer videos. No data is collected.</p>
+<script>
+const C="https://cdn.shopify.com/s/files/1/1662/1831/files/",U="https://duer.com/en-ca/products/";
+const R={
+desk:{k:"For desk to dinner",f:"No Sweat",d:"Looks like a crisp trouser, feels like your favourite sweats. 96% plant-based fibres with TENCEL™ Lyocell that stays cool and dry all day, and 360° stretch.",s:["9.88 oz","360° stretch","96% plant-based"],
+ m:{t:"No Sweat Slim Taper - Kelp",p:'$109 <s>$139</s>',i:[C+"MFNS1001-No_Sweat_Slim-KELP_5214.jpg",C+"MFNS1001-No_Sweat_Slim-KELP_5243.jpg"],h:"no-sweat-slim-taper-kelp"},
+ w:{t:"No Sweat Denim High Rise Slim Straight - London Fog",p:'$79 <s>$139</s>',i:[C+"WFIS5034-LDF-No_Sweat_Denim_High_Rise_Slim_Straight-London_Fog_5702.jpg",C+"WFIS5034-LDF-No_Sweat_Denim_High_Rise_Slim_Straight-London_Fog_5743.jpg"],h:"womens-no-sweat-denim-high-rise-slim-straight-london-fog"}},
+move:{k:"For days on the move",f:"Performance Denim",d:"The first of its kind: 360° stretch for unrestricted movement, COOLMAX® fibres that pull moisture away, and an antimicrobial finish for more wears between washes.",s:["10.2 oz","360° stretch","antimicrobial"],
+ m:{t:"Performance Denim Slim Straight - Rinse",p:'$139',i:[C+"MBT10019-Performance_Denim_Slim_Straight-Rinse_1147.jpg",C+"MBT10019-Performance_Denim_Slim_Straight-Rinse_1166.jpg"],h:"mens-performance-denim-slim-straight-rinse"},
+ w:{t:"Performance Denim Mid Rise Slim Taper - Classic Stone",p:'$139',i:[C+"WBT10012-Performance_Jean_MidRise_Slim_Taper-Classic_Stone_1213.jpg",C+"WBT10012-Performance_Jean_MidRise_Slim_Taper-Classic_Stone_1238.jpg"],h:"womens-performance-denim-mid-rise-slim-taper-classic-stone"}},
+heat:{k:"For hot days",f:"Performance Denim Lite",d:"All the properties of Performance Denim at 25% less weight. COOLMAX® fibres keep you cool and dry, so you never trade style for comfort when it heats up.",s:["7.5 oz","25% lighter","moisture-wicking"],
+ m:{t:"Performance Denim Lite Slim Straight - Carbon Stone",p:'$139',i:[C+"CarbonStone-04.jpg",null],h:"mens-performance-denim-lite-slim-straight-carbon-stone"},
+ w:{t:"Performance Denim Lite Pleated Short - Modern Rinse",p:'$49 <s>$89</s>',i:[C+"C-WSWR2013-Performance_Denim_Lite_Pleated_Short-Modern_Rinse_4982.jpg",null],h:"womens-performance-denim-lite-pleated-short-modern-rinse"}},
+cold:{k:"For cold, wet days",f:"Tech Fleece Denim",d:"Fleece fibres woven into the denim for warmth without bulk, with a durable water-repellent finish against the weather. Still looks like your favourite jeans.",s:["12.5 oz","fleece interwoven","DWR finish"],
+ m:{t:"Tech Fleece Denim Straight - Cold Front",p:'$179',i:[C+"MBT10015-Tech_Fleece_Denim_Straight-ColdFront_3590.jpg",C+"MBT10015-Tech_Fleece_Denim_Straight-ColdFront_3659.jpg"],h:"mens-tech-fleece-denim-straight-cold-front"},
+ w:{t:"Tech Fleece Denim High Rise Straight - Galaxy Rinse",p:'$184',i:[C+"WBT10018-Tech_Fleece_Denim_High_Rise_Straight-Galaxy_1_0520.jpg",C+"WBT10018-Tech_Fleece_Denim_High_Rise_Straight-Galaxy_1_0567.jpg"],h:"tech-fleece-denim-high-rise-straight-galaxy-rinse"}},
+office:{k:"For the office",f:"NuStretch",d:"A modern trouser with breathable cotton, performance fibres and four-way stretch. Sharp through the workday, easy through the evening.",s:["210 gsm","four-way stretch","shape retention"],
+ m:{t:"NuStretch Slim Straight Trouser - Black",p:'$154',i:[C+"MPHS1923-NuStretch_Performance_Trouser_Slim-Black_3047-ECOM_0cd19894-f12b-4d7a-8beb-e16ee5e4f153.jpg",null],h:"mens-nustretch-slim-straight-trouser-black-revised"},
+ w:{t:"NuStretch High Rise Trouser - Black",p:'$89 <s>$149</s>',i:[C+"C-WPHR1616-NuStretch_High_Rise_Trouser-Black_4475.jpg",null],h:"womens-nustretch-high-rise-trouser-black"}}
+};
+let K="desk",G="m";
+function show(){const r=R[K],p=r[G];i1.src=p.i[0];i1.alt=p.t;i2.src=p.i[1]||p.i[0];i2.style.objectPosition=p.i[1]?"center":"center 80%";rk.textContent=r.k;rt.textContent=p.t;rf.textContent=r.f+" fabric";rp.innerHTML=p.p+' <span style="font-size:14px;color:#6b7079;font-weight:500">CAD</span>';rd.textContent=r.d;rs.innerHTML=r.s.map(x=>"<span>"+x+"</span>").join("");ra.href=U+p.h;
+document.querySelectorAll('#opts button').forEach(b=>b.classList.toggle('on',b.dataset.k===K));document.querySelectorAll('#tog button').forEach(b=>b.classList.toggle('on',b.dataset.g===G))}
+opts.addEventListener('click',e=>{if(e.target.dataset.k){K=e.target.dataset.k;show()}});
+tog.addEventListener('click',e=>{if(e.target.dataset.g){G=e.target.dataset.g;show()}});show();
+</script>
+</body>
+</html>
